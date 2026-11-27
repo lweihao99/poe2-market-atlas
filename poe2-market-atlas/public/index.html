@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PoE 2 国际服市场行情、收藏和构筑预算">
+<title>PoE 2 市场与 BD</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="frame top-inner"><a href="#market" class="brand"><span class="emblem" aria-hidden="true">Ⅱ</span><span>PoE 2 <strong>交易行</strong></span></a><nav aria-label="主导航"><a href="#market" data-tab="market">市场行情</a><a href="#watch" data-tab="watch">我的收藏</a><a href="#builds" data-tab="builds">BD 装备库</a></nav><label class="league">国际服赛季<select id="league" aria-label="国际服赛季" disabled><option>正在读取赛季</option></select></label></div></header>
+<main class="frame">
+<section id="marketView">
+<div class="heading"><div><p class="eyebrow">PATH OF EXILE 2 / 国际服</p><h1 id="marketTitle">市场行情</h1></div><div class="update"><span id="stamp" aria-live="polite"></span><button id="refresh" type="button">刷新行情</button></div></div>
+<div id="metrics" class="metrics"></div>
+<div id="analysis" class="analysis" aria-live="polite"></div>
+<section class="book" aria-labelledby="bookTitle">
+<div class="book-head"><h2 id="bookTitle">行情列表</h2><label class="search"><span class="sr">搜索物品</span><input type="search" id="query" placeholder="搜索英文或中文物品名"></label></div>
+<div class="filters"><label>分类<select id="category"></select></label><label>涨跌<select id="direction"><option value="all">全部</option><option value="up">上涨</option><option value="down">下跌</option></select></label><label>排序<select id="sort"><option value="activity">成交量 / 挂单数</option><option value="gain">涨幅最高</option><option value="loss">跌幅最大</option><option value="price">价格最高</option><option value="name">物品名称</option></select></label><span id="count"></span></div>
+<div id="marketStatus" class="notice" role="status"></div>
+<div id="tableScroll" class="table-scroll"><table><thead><tr><th scope="col">物品</th><th scope="col">参考价</th><th scope="col" id="activityTitle">成交量</th><th scope="col">区间涨跌</th><th scope="col">走势</th><th scope="col">操作</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="book-footer"><button id="more" hidden>显示更多</button><span id="marketFoot"></span></div>
+</section>
+</section>
+<section id="buildView" hidden>
+<div class="heading"><div><p class="eyebrow">PATH OF EXILE 2 / 我的构筑</p><h1>BD 装备库</h1></div><button id="newBuild" class="primary">新建 BD</button></div>
+<p id="buildStatus" role="status"></p><div id="buildList" class="build-list"></div>
+</section>
+<footer><a href="https://poe.ninja/docs/api" target="_blank" rel="noopener noreferrer">行情来源 · poe.ninja</a><a href="https://www.pathofexile.com/trade2" target="_blank" rel="noopener noreferrer">官方交易站</a><a href="https://poe.ninja/poe2/builds" target="_blank" rel="noopener noreferrer">浏览热门 BD</a></footer>
+</main>
+<dialog id="buildDialog"><form id="buildForm"><div class="dialog-head"><h2 id="dialogTitle">新建 BD</h2><button type="button" id="closeBuild" aria-label="关闭">×</button></div>
+<div class="form-grid"><label>BD 名称<input name="title" maxlength="100" required></label><label>赛季<select name="league" required></select></label><label>升华 / 主技能<input name="skill" maxlength="140"></label><label>攻略链接<input name="guide" type="url" maxlength="2000" placeholder="https://"></label></div>
+<label>PoB 2 分享码<textarea name="code" rows="3" maxlength="100000"></textarea></label>
+<div class="dialog-head gear-head"><h3>核心装备</h3><button id="addGear" type="button">添加装备</button></div><div id="gearFields"></div>
+<div class="dialog-actions"><span id="formStatus" role="status"></span><button class="primary" type="submit">保存 BD</button></div></form></dialog>
+<dialog id="chooseBuild"><form id="chooseForm"><div class="dialog-head"><h2>加入 BD</h2><button type="button" id="chooseCancel">取消</button></div><p id="pickedGear"></p><label>目标构筑<select id="chooseTarget"></select></label><div class="dialog-actions"><button class="primary" type="submit">添加到装备清单</button></div></form></dialog>
+<div id="toast" role="status" class="toast" hidden></div>
+</body></html>
