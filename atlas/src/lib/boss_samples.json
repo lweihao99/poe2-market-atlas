@@ -1,0 +1,266 @@
+{
+  "arbiter-of-ash": [
+    {
+      "version": "0.3.0c",
+      "tier": "Uber",
+      "total": 100,
+      "known": 100,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Chest (Morior Invictus)",
+          "hits": 41
+        },
+        {
+          "label": "Helmet (Solus Ipse)",
+          "hits": 23
+        },
+        {
+          "label": "Gloves (Sine Aequo)",
+          "hits": 6
+        },
+        {
+          "label": "Boots (Ab Aeterno)",
+          "hits": 8
+        },
+        {
+          "label": "Sceptre (Sacred Flame)",
+          "hits": 7
+        },
+        {
+          "label": "Jewel (Prism of Belief)",
+          "hits": 15
+        }
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "tier": "Normal",
+      "total": 100,
+      "known": 100,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Chest (Morior Invictus)",
+          "hits": 68
+        },
+        {
+          "label": "Helmet (Solus Ipse)",
+          "hits": 4
+        },
+        {
+          "label": "Gloves (Sine Aequo)",
+          "hits": 6
+        },
+        {
+          "label": "Boots (Ab Aeterno)",
+          "hits": 20
+        },
+        {
+          "label": "Sceptre (Sacred Flame)",
+          "hits": 0
+        },
+        {
+          "label": "Jewel (Prism of Belief)",
+          "hits": 2
+        }
+      ]
+    }
+  ],
+  "king-in-the-mists": [
+    {
+      "version": "0.3.0c",
+      "tier": "3",
+      "total": 50,
+      "known": 48,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Beetlebite",
+          "hits": 20
+        },
+        {
+          "label": "Ingenuity",
+          "hits": 18
+        },
+        {
+          "label": "The Burden of Shadows",
+          "hits": 4
+        },
+        {
+          "label": "Pragmatism",
+          "hits": 3
+        },
+        {
+          "label": "From Nothing",
+          "hits": 3
+        }
+      ]
+    }
+  ],
+  "xesht": [
+    {
+      "version": "0.3.0",
+      "tier": "4",
+      "total": 143,
+      "known": 142,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Beyond Reach",
+          "hits": 42
+        },
+        {
+          "label": "Xoph's Blood",
+          "hits": 20
+        },
+        {
+          "label": "The Pandemonius",
+          "hits": 15
+        },
+        {
+          "label": "Choir of the Storm",
+          "hits": 25
+        },
+        {
+          "label": "Hand of WIsdom and Action",
+          "hits": 14
+        },
+        {
+          "label": "Skin of the Loyal",
+          "hits": 10
+        },
+        {
+          "label": "Controlled Metamorphosis",
+          "hits": 16
+        }
+      ]
+    }
+  ],
+  "zarokh": [
+    {
+      "version": "0.2.0h",
+      "tier": "",
+      "total": 747,
+      "known": 747,
+      "runs": 264,
+      "counts": [
+        {
+          "label": "Burden of Leadership (Tapestry)",
+          "hits": 232
+        },
+        {
+          "label": "Peacemaker's Draught (Amphora)",
+          "hits": 233
+        },
+        {
+          "label": "Remembered Tales (Coffer)",
+          "hits": 126
+        },
+        {
+          "label": "Desperate Alliance (Vase)",
+          "hits": 97
+        },
+        {
+          "label": "Changing Seasons (Seal)",
+          "hits": 59
+        },
+        {
+          "label": "Last Flame (Incense)",
+          "hits": 0
+        }
+      ]
+    }
+  ],
+  "olroth": [
+    {
+      "version": "0.3.0b",
+      "tier": "3",
+      "total": 21,
+      "known": 21,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Olrovasara",
+          "hits": 10
+        },
+        {
+          "label": "Keeper of the Arc",
+          "hits": 6
+        },
+        {
+          "label": "Svalinn",
+          "hits": 3
+        },
+        {
+          "label": "Heroic Tragedy",
+          "hits": 2
+        },
+        {
+          "label": "Olroth's Resolve",
+          "hits": 0
+        }
+      ]
+    },
+    {
+      "version": "0.3.0c",
+      "tier": "3",
+      "total": 50,
+      "known": 49,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Olrovasara",
+          "hits": 20
+        },
+        {
+          "label": "Keeper of the Arc",
+          "hits": 17
+        },
+        {
+          "label": "Svalinn",
+          "hits": 5
+        },
+        {
+          "label": "Heroic Tragedy",
+          "hits": 7
+        },
+        {
+          "label": "Olroth's Resolve",
+          "hits": 0
+        }
+      ]
+    }
+  ],
+  "trialmaster": [
+    {
+      "version": "0.2.0h",
+      "tier": "",
+      "total": 48,
+      "known": 48,
+      "runs": null,
+      "counts": [
+        {
+          "label": "Glimpse of Chaos",
+          "hits": 21
+        },
+        {
+          "label": "Zerphi's Genesis",
+          "hits": 18
+        },
+        {
+          "label": "Mahuxotl's",
+          "hits": 7
+        },
+        {
+          "label": "Hateforge",
+          "hits": 1
+        },
+        {
+          "label": "The Adorned",
+          "hits": 1
+        }
+      ]
+    }
+  ]
+}

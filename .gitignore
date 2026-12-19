@@ -1,0 +1,15 @@
+dist/
+.local-pob/
+__pycache__/
+.local-records.json
+.local-records.json.tmp
+atlas/node_modules/
+
+.openai/
+.env*
+node_modules/
+public/atlas.js
+public/today.js
+public/atlas.css
+*.dpapi
+*.log

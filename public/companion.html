@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>插件管理 · Atlas Companion</title><link rel="stylesheet" href="/companion.css"><script defer src="/companion.js"></script><link rel="stylesheet" href="/studio.css"><script defer src="/studio.js"></script></head>
+<body class="studio companion-page"><main><div class="studio-bar"><span>本机　/　插件管理</span><a href="/#filter">过滤器与音效 ↗</a></div>
+<header><div><h1>插件管理</h1><p id="seen">正在连接本机助手…</p></div><button id="sync" disabled>同步物价与过滤器</button></header>
+<div id="notice" role="status"></div>
+<section class="cards">
+<article><h2>桌面插件</h2><strong id="tray">—</strong><p id="overlay"></p></article>
+<article><h2>物价缓存</h2><strong id="price">—</strong><p id="league"></p><details id="label_audit" hidden><summary id="label_summary"></summary><p id="label_detail"></p></details></article>
+<article><h2>游戏过滤器</h2><strong id="file">—</strong><p id="filename"></p><p id="check"></p></article></section>
+<section class="settings"><div><h2>浮窗设置</h2><p>在仓库指向传奇，按 <kbd>Ctrl+C</kbd> 看价格、效果和词缀档次。<kbd>F6</kbd> 展开或翻页，<kbd>Alt+Q</kbd> 识别屏幕。</p><details><summary>报价来源与匹配规则</summary><p>未切割宝石按宝石等级查价，血脉辅助宝石按全名匹配。碑牌区分普通、魔法和稀有。名称表每天检查，检测到新赛季或版本变更时提前更新。通货自动计算整组价值，暗金用 Ctrl+C 按名称、底材和腐化状态匹配，支持英文、简中和繁中名称。白装按物等查价，缺少同档报价时只列邻近物等作对照。补充行情来自 Meet The Market（MTM），仅显示近 7 天至少 10 条挂单的历史中位价。试炼混合等级统计，未鉴定暗金仅比较已鉴定款。白底参考价为同物等组挂单的第 25 百分位，另列中位价与样本数。</p></details></div>
+<label>传奇效果<select id="effects"><option value="brief">价格＋效果与档次</option><option value="full">价格＋详细效果与档次</option><option value="off">只看价格</option></select></label>
+<label>显示时长<select id="seconds"><option value="4">4 秒</option><option value="7">7 秒</option><option value="12">12 秒</option></select></label>
+<label>字号<select id="font"><option>10</option><option>11</option><option>13</option><option>15</option></select></label>
+<button id="save" disabled>保存设置</button></section>
+<section class="effect-guide">
+<div><h2>仓库查价预览</h2><p id="effect_status">等待助手上报本机词典</p>
+<p><kbd>Ctrl+C</kbd> 看两条重点词缀。按 <kbd>F6</kbd> 查看已匹配的数值范围、挂单样本和完整机制。</p>
+<details class="roll-guide"><summary>哪些词缀值得单独查价？</summary>
+<p>★ 表示该数值段在当季高价挂单中更常见。按同名、同底材对比近 7 天的 <a href="https://meetthemarket.gg/" target="_blank" rel="noopener noreferrer">MTM</a> 数据，两组各至少 20 条，排除截断的分段。样本可能包含腐化物品。星标只提示查价，无法推算成交价或组合溢价。</p>
+<p>满值指达到最佳端点，高档从 80% 起，中档从 40% 起，其余为低档。双段点伤取两段位置的平均值。方向不明确时只显示区间位置。搭配亮点按属性协同提示，未必有市场溢价。</p>
+<p>未鉴定时隐藏分析。腐化装备只对照原版范围。未识别的词缀不评级。复制内容仅在本机分析。</p></details>
+<small><a href="/database.html?kind=unique&amp;q=Decree+of+Flight">飞行法令 ↗</a> · <a href="https://www.poe2wiki.net/w/index.php?oldid=128759#Mechanics" target="_blank" rel="noopener noreferrer">PoE 2 Wiki 贡献者</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 3.0</a></small></div>
+<div class="effect-sample"><strong>Decree of Flight　·　示例报价</strong><div id="sample_details"><b id="sample_title">传奇效果 · Wiki 整理　F6 档次与依据</b><p>神圣斗魄　只改变角色外观，让角色看起来悬浮，没有额外战斗效果。翻滚加速和防卫来自这双鞋的其他词缀。</p><div class="roll-sample" id="sample_roll">词缀档次　翻滚速度 30% 满值 · 翻滚防卫 19% 高档<br>搭配亮点 · 翻滚与防卫双高</div></div></div>
+</section>
+<section class="history">
+<div class="history_head"><h2>未匹配报价</h2><span id="summary">等待同步</span>
+<label>筛选记录 <select id="scope"><option value="open">待排查</option><option value="retry">现可匹配</option><option value="missing">名称或版本</option><option value="resolved">已恢复</option><option value="all">全部</option></select></label></div>
+<p>收录仓库 Ctrl+C 和 F6 查价中读到名称的失败记录。相同物品、版本和原因合并，保留最近 80 组。本机用当前报价复核旧记录。标有「现可匹配」的物品可在仓库再次按 Ctrl+C 验证，成功后会标为已恢复。</p>
+<div id="history_rows"></div></section>
+<footer>每 10 秒检查状态 · 时间按浏览器当地时区显示。过滤器时间取自游戏配置所选文件，更新后可能需要在游戏中重新加载。</footer></main></body></html>

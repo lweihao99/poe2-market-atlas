@@ -1,0 +1,428 @@
+[
+  {
+    "key": "arbiter-of-ash",
+    "label": "灰烬仲裁者",
+    "name": "The Arbiter of Ash",
+    "access": "古代、褪色、风化三枚危机碎片",
+    "tickets": [
+      "Ancient Crisis Fragment",
+      "Faded Crisis Fragment",
+      "Weathered Crisis Fragment"
+    ],
+    "note": "普通与 Uber 样本分开。",
+    "history": "0.3–0.5 · 普通 235 / Uber 100",
+    "link": "https://www.poe2wiki.net/wiki/The_Arbiter_of_Ash",
+    "names": [
+      "Morior Invictus",
+      "Solus Ipse",
+      "Sine Aequo",
+      "Ab Aeterno",
+      "Sacred Flame",
+      "Prism of Belief",
+      "The Arbiter's Reliquary Key",
+      "Arbiter's Ignition"
+    ],
+    "gid": 469733814
+  },
+  {
+    "key": "king-in-the-mists",
+    "label": "迷雾之王",
+    "name": "The King in the Mists",
+    "access": "祭坛 · 觐见门票",
+    "tickets": [
+      "An Audience with the King"
+    ],
+    "note": "Head of the King 与钥匙属于额外奖励。",
+    "history": "0.3 · Wiki 样本 478",
+    "link": "https://www.poe2wiki.net/wiki/The_King_in_the_Mists",
+    "names": [
+      "Ingenuity",
+      "The Burden of Shadows",
+      "Pragmatism",
+      "From Nothing",
+      "Head of the King",
+      "Ritualistic Reliquary Key"
+    ],
+    "gid": 1220755216
+  },
+  {
+    "key": "xesht",
+    "label": "裂隙之主",
+    "name": "Xesht, We That Are One",
+    "access": "扭曲领域 · 首领囊",
+    "tickets": [
+      "Breachlord Sac"
+    ],
+    "note": "低难度、Uber 与带大师加成的样本不能合并。",
+    "history": "0.3 · 143 件 / 0.5.5 Uber · 500 样本",
+    "link": "https://www.poe2wiki.net/wiki/Xesht,_We_That_Are_One",
+    "names": [
+      "Beyond Reach",
+      "Xoph's Blood",
+      "The Pandemonius",
+      "Choir of the Storm",
+      "Hand of Wisdom and Action",
+      "Skin of the Loyal",
+      "Controlled Metamorphosis",
+      "Xesht's Reliquary Key",
+      "Xoph's Pyre",
+      "Tul's Stillness",
+      "Esh's Radiance",
+      "Uul-Netol's Embrace"
+    ],
+    "gid": 1606330249
+  },
+  {
+    "key": "zarokh",
+    "label": "时间领主",
+    "name": "Zarokh, the Temporal",
+    "access": "四层试炼 · 按圣物路线计费",
+    "tickets": [],
+    "note": "每次可能掉多件圣物。The Last Flame 对应 Temporalis，The Desperate Alliance 对应 Against the Darkness，另有挑战条件。",
+    "history": "0.2 · 264 场 / 747 件圣物",
+    "link": "https://www.poe2wiki.net/wiki/Zarokh,_the_Temporal",
+    "names": [
+      "The Burden of Leadership",
+      "The Peacemaker's Draught",
+      "The Desperate Alliance",
+      "The Changing Seasons",
+      "The Last Flame",
+      "Zarokh's Refrain",
+      "Zarokh's Revolt",
+      "Varashta's Blessing",
+      "Against the Darkness",
+      "Sandstorm Visage",
+      "Temporalis",
+      "The Remembered Tales",
+      "Sekhema's Resolve"
+    ],
+    "gid": 1355858827
+  },
+  {
+    "key": "simulacrum",
+    "label": "迷雾幻象",
+    "name": "The Simulacrum",
+    "access": "完成第 7 波",
+    "tickets": [
+      "Simulacrum"
+    ],
+    "note": "按整轮结算。Wiki 列出终波专属传奇和 1–2 枚 Raven's Reflection。Split Personality 列在乌鸦戏法师奖励中。",
+    "history": "0.5 · 59 轮",
+    "link": "https://www.poe2wiki.net/wiki/The_Simulacrum",
+    "names": [
+      "Raven's Reflection",
+      "Assailum",
+      "Perfidy",
+      "Collapsing Horizon",
+      "Melting Maelstrom",
+      "Strugglescream",
+      "Megalomaniac",
+      "Voices",
+      "Tangmazu's Reliquary Key"
+    ],
+    "gid": 0
+  },
+  {
+    "key": "olroth",
+    "label": "远征之王",
+    "name": "Olroth, Origin of the Fall",
+    "access": "远征日志 · Obscure Island",
+    "tickets": [],
+    "note": "日志未必包含目标区域，实际成本需自行核算。Olroth's Conviction 归入畸变体。",
+    "history": "0.3 · 71 件",
+    "link": "https://www.poe2wiki.net/wiki/Olroth,_Origin_of_the_Fall",
+    "names": [
+      "Olrovasara",
+      "Keeper of the Arc",
+      "Svalinn",
+      "Heroic Tragedy",
+      "Olroth's Resolve",
+      "Olroth's Reliquary Key",
+      "Uhtred's Augury",
+      "Uhtred's Exodus",
+      "Uhtred's Omen",
+      "Shattered Triskelion"
+    ],
+    "gid": 2101548158
+  },
+  {
+    "key": "trialmaster",
+    "label": "混沌试炼大师",
+    "name": "The Trialmaster",
+    "access": "三枚命运碎片",
+    "tickets": [
+      "Deadly Fate",
+      "Victorious Fate",
+      "Cowardly Fate"
+    ],
+    "note": "三枚碎片只计入场材料，不含其他试炼成本。",
+    "history": "0.2 · 48 件",
+    "link": "https://www.poe2wiki.net/wiki/The_Trialmaster",
+    "names": [
+      "The Adorned",
+      "Mahuxotl's Machination",
+      "Glimpse of Chaos",
+      "Zerphi's Genesis",
+      "Hateforge",
+      "The Trialmaster's Reliquary Key",
+      "Ixchel's Torment"
+    ],
+    "gid": 760222508
+  },
+  {
+    "key": "sevira",
+    "label": "Sevira · 西拉斯君主",
+    "name": "Sevira, Sovereign of Silas",
+    "access": "三枚印戒 → The Sanguar Sanctuary",
+    "tickets": [
+      "Sevira's First Signet",
+      "Sevira's Second Signet",
+      "Sevira's Third Signet"
+    ],
+    "note": "仅按可交易印戒估算入场材料。任务版印戒不计价，首次金库钥匙不计入重复收益。",
+    "history": "",
+    "link": "https://www.poe2wiki.net/wiki/Sevira,_Sovereign_of_Silas",
+    "names": [
+      "Pale Sovereign's Demand",
+      "Reins of the Lord",
+      "Sable Edge",
+      "Belmund's Bane",
+      "Belmund's Bandolier",
+      "Penance",
+      "Cradle of Blood",
+      "Sevira's Devotion",
+      "Sevira's Malice"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "Pale Sovereign's Demand",
+      "Reins of the Lord",
+      "Sable Edge",
+      "Belmund's Bane"
+    ]
+  },
+  {
+    "key": "divinity",
+    "label": "神性仲裁者",
+    "name": "The Arbiter of Divinity",
+    "access": "Origin Tower · 起源核心",
+    "tickets": [
+      "Origin Core"
+    ],
+    "note": "也可比较 Origin Spark 与 Origin Cradle 的合成成本。",
+    "history": "Wiki 样本 1,000 · 版本待核",
+    "link": "https://www.poe2wiki.net/wiki/The_Arbiter_of_Divinity",
+    "names": [
+      "The Ordained",
+      "Decree of Acuity",
+      "Decree of Flight",
+      "Decree of Loyalty",
+      "Immaculate Adherence",
+      "Opportunity",
+      "Seraph's Heart",
+      "Her Declaration",
+      "Arbiter's Reach",
+      "Prototype Seventeen"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "The Ordained",
+      "Decree of Acuity",
+      "Decree of Flight",
+      "Decree of Loyalty",
+      "Immaculate Adherence",
+      "Opportunity"
+    ]
+  },
+  {
+    "key": "bodach",
+    "label": "The Bodach",
+    "name": "The Bodach",
+    "access": "Caer Tarth · 5 枚暗影召唤",
+    "tickets": [
+      "Call of the Shadows"
+    ],
+    "note": "按 5 枚门票计价。",
+    "history": "0.5 · 100 样本",
+    "link": "https://www.poe2wiki.net/wiki/The_Bodach",
+    "names": [
+      "Vestige of Darkness",
+      "Forgotten Warden",
+      "Sylvan's Effigy",
+      "Liminal Coil",
+      "Periphery",
+      "Catha's Brilliance",
+      "Mórrigan's Insight",
+      "Carved Mischief",
+      "Carved Majesty",
+      "Carved Tenacity",
+      "Carved Cunning"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "Vestige of Darkness",
+      "Forgotten Warden",
+      "Sylvan's Effigy",
+      "Liminal Coil",
+      "Periphery"
+    ]
+  },
+  {
+    "key": "raven",
+    "label": "乌鸦戏法师",
+    "name": "The Raven Trickster",
+    "access": "迷雾 · 乌鸦之镜",
+    "tickets": [
+      "Raven's Reflection"
+    ],
+    "note": "一场可能包含多件掉落，不能用物品总数代替击杀数。",
+    "history": "0.5 · 234 击杀 / 295 件",
+    "link": "https://www.poe2wiki.net/wiki/The_Raven_Trickster",
+    "names": [
+      "Veilpiercer",
+      "Sadist's Mercy",
+      "The Auspex",
+      "Horror's Flight",
+      "The Raven's Flock",
+      "Split Personality",
+      "Trickster's Shard",
+      "Tangmazu's Thurible",
+      "Raven-Touched Shard"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "Veilpiercer",
+      "Sadist's Mercy",
+      "The Auspex",
+      "Horror's Flight",
+      "The Raven's Flock",
+      "Split Personality"
+    ]
+  },
+  {
+    "key": "aberration",
+    "label": "畸变体",
+    "name": "The Aberration",
+    "access": "远征 · Verisium Crater",
+    "tickets": [
+      "The Triskelion Reforged"
+    ],
+    "note": "矿石与对应的装备不可重复计价。",
+    "history": "0.5 · 562 样本",
+    "link": "https://www.poe2wiki.net/wiki/The_Aberration",
+    "names": [
+      "Venerable Starlit Ore",
+      "Eyes of the Runefather",
+      "Warding Starlit Ore",
+      "Duality",
+      "Veridical Starlit Ore",
+      "Eventide Petals",
+      "Revered Starlit Ore",
+      "The Unleashed",
+      "Twisted Empyrean",
+      "Olroth's Conviction",
+      "Olroth's Hubris",
+      "Emergent Protection",
+      "Emergent Instinct",
+      "Emergent Possibility",
+      "Emergent Vigour"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "Venerable Starlit Ore",
+      "Warding Starlit Ore",
+      "Veridical Starlit Ore",
+      "Revered Starlit Ore"
+    ]
+  },
+  {
+    "key": "kulemak",
+    "label": "库勒马克化身",
+    "name": "Vessel of Kulemak",
+    "access": "深渊 · The Black Cathedral",
+    "tickets": [
+      "Kulemak's Invitation"
+    ],
+    "note": "不同阶段和选择影响奖励，Wiki 标记掉率待更新。",
+    "history": "",
+    "link": "https://www.poe2wiki.net/wiki/Vessel_of_Kulemak",
+    "names": [
+      "Grip of Kulemak",
+      "Tecrod's Revenge",
+      "Darkness Enthroned",
+      "The Unborn Lich",
+      "Undying Hate",
+      "The Master's Reach",
+      "The Watcher in the Dark"
+    ],
+    "gid": 0,
+    "main_pool": []
+  },
+  {
+    "key": "atziri",
+    "label": "红皇后阿兹里",
+    "name": "Atziri, the Red Queen",
+    "access": "瓦尔神庙 · 皇家通道",
+    "tickets": [],
+    "note": "击败后用勋章开启宝库，宝库和皇家藏品分开结算。",
+    "history": "0.4 · 100 样本",
+    "link": "https://www.poe2wiki.net/wiki/Atziri,_the_Red_Queen",
+    "names": [
+      "Atziri's Medallion",
+      "Atziri's Step",
+      "Drillneck",
+      "Atziri's Splendour",
+      "Atziri's Rule",
+      "Atziri's Contempt",
+      "Flesh Crucible",
+      "Sacrificial Regalia",
+      "Atziri's Communion",
+      "Atziri's Impatience"
+    ],
+    "gid": 0,
+    "main_pool": [
+      "Atziri's Step",
+      "Drillneck",
+      "Atziri's Splendour",
+      "Atziri's Rule",
+      "Atziri's Contempt",
+      "Flesh Crucible"
+    ]
+  },
+  {
+    "key": "eldra",
+    "label": "Eldra · 城堡军阀",
+    "name": "Eldra, Warlord of Rathmire",
+    "access": "Rathmire Castle",
+    "tickets": [],
+    "note": "城堡宝库可提供赛季材料。暂无可核实的单独掉落表，不能把整个宝库算作首领掉落。",
+    "history": "",
+    "link": "https://poe2db.tw/us/Eldra%2C_Warlord_of_Rathmire",
+    "names": [],
+    "gid": 0
+  },
+  {
+    "key": "rithva",
+    "label": "Rithva · 城堡军阀",
+    "name": "Rithva, Warlord of Lazarin",
+    "access": "Lazarin Castle",
+    "tickets": [],
+    "note": "城堡宝库可提供赛季材料。暂无可核实的单独掉落表，不能把整个宝库算作首领掉落。",
+    "history": "",
+    "link": "https://poe2db.tw/us/Rithva%2C_Warlord_of_Lazarin",
+    "names": [],
+    "gid": 0
+  },
+  {
+    "key": "laukoto",
+    "label": "Laukoto · 城堡军阀",
+    "name": "Laukoto, Warlord of Morukoa",
+    "access": "Morukoa Castle",
+    "tickets": [],
+    "note": "城堡宝库可提供赛季材料。暂无可核实的单独掉落表，不能把整个宝库算作首领掉落。",
+    "history": "",
+    "link": "https://poe2db.tw/us/Laukoto%2C_Warlord_of_Morukoa",
+    "names": [],
+    "gid": 0
+  }
+]

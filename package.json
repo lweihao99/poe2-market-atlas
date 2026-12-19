@@ -1,1 +1,9 @@
-{"private":true,"type":"module","scripts":{"build":"node --preserve-symlinks-main build.mjs","start":"node --preserve-symlinks-main preview.mjs"}}
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --preserve-symlinks-main build.mjs",
+    "start": "node --preserve-symlinks-main preview.mjs",
+    "test": "node --test today.test.mjs farm-evidence.test.mjs item-database.test.mjs decisions.test.mjs season-sim.test.mjs boss-evidence.test.mjs run-stats.test.mjs advisor.test.mjs brain-audit.test.mjs brain-tools.test.mjs build-catalog.test.mjs catalog-decision.test.mjs dashboard.test.mjs images.test.mjs pob-jobs.test.mjs trade-link.test.mjs workbench.test.mjs worker.test.mjs season-meta.test.mjs economy-filter.test.mjs"
+  }
+}

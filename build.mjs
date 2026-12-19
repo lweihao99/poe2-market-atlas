@@ -1,6 +1,10 @@
-import {mkdirSync,readFileSync,writeFileSync,copyFileSync} from 'node:fs';
+import {existsSync,mkdirSync,readFileSync,writeFileSync,copyFileSync} from 'node:fs';
 mkdirSync('dist/server',{recursive:true});
 mkdirSync('dist/.openai',{recursive:true});
-copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');
-const sources = Object.fromEntries(['index.html','style.css','app.js'].map(path=>[path,readFileSync('public/'+path,'utf8')]));
-writeFileSync('dist/server/index.js','const assets = '+JSON.stringify(sources)+';\n'+readFileSync('worker.js','utf8'));
+if(existsSync('.openai/hosting.json'))copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');
+const sources = Object.fromEntries([...Array.from({length:5},(_,index_value)=>'Atlas_Level_'+(index_value+1)+'.filter'),'Atlas_Starter.filter','Atlas_Value_Base.filter','studio.css','studio.js','today.js','companion.html','companion.css','companion.js','atlas.html','atlas.js','atlas.css','jewel-guide.js','passive-tree.js','passive-tree-1_0.json','passive-tree-0_5.json','index.html','style.css','app.js','decisions.js','advisor.js','database.html','database.js','database.css','season-ranking.js','season-discovery.js','build-catalog.js','auto-pob.js','catalog-sample.js','workbench.js','brain-audit.js','brain-tools.js','db-reader.js','db-effects.js','affix-search.js','affix-value.js','tablet-plan.js','catalog-decision.js','economy-filter.js','economy-filter-ui.js','filter-audio.js'].map(path=>[path,readFileSync('public/'+path,'utf8')]));
+for(const tone of ['wood','ding','double','crown']){
+ const filename='atlas-'+tone+'-v1.mp3';
+ sources[filename]=readFileSync('public/'+filename).toString('base64');
+}
+writeFileSync('dist/server/index.js','const assets = '+JSON.stringify(sources)+';\n'+readFileSync('pob-jobs.js','utf8')+'\n'+readFileSync('public/season-meta.js','utf8').replaceAll('export function ', 'function ')+'\n'+readFileSync('public/economy-filter.js','utf8').replaceAll('export ', '')+'\n'+readFileSync('economy-filter-service.js','utf8')+'\n'+'const boss_catalog = '+readFileSync('atlas/src/lib/boss_catalog.json','utf8')+';\n'+readFileSync('craft-exchange.js','utf8').replaceAll('export ','')+'\n'+readFileSync('atlas/src/lib/boss_records.mjs','utf8').replaceAll('export ','')+'\n'+readFileSync('boss-evidence.js','utf8').replaceAll('export ','')+'\n'+readFileSync('item-database.js','utf8').replaceAll('export ','')+'\n'+readFileSync('season-guides.js','utf8').replaceAll('export ','')+'\n'+readFileSync('farm-evidence.js','utf8').replaceAll('export ','')+'\n'+readFileSync('market-health.js','utf8').replaceAll('export ','')+'\n'+readFileSync('worker.js','utf8').replace(/^import .*;\s*/gm,''));

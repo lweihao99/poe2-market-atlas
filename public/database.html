@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>装备与机制 · Atlas</title>
+<link rel="stylesheet" href="/studio.css"><link rel="stylesheet" href="/database.css">
+<script defer src="/studio.js"></script><script type="module" src="/database.js"></script>
+</head>
+<body class="studio db-page"><main>
+<div class="studio-bar"><span>工作区　/　装备与机制</span><a href="https://poe2db.tw/us/" target="_blank" rel="noopener noreferrer">PoE2DB ↗</a></div>
+<header><div><h1>装备与机制</h1><p id="sync" role="status">正在核对本地资料版本…</p></div><button id="refresh">检查更新</button></header>
+<div id="notice"></div>
+<section aria-label="搜索资料" id="filters" hidden>
+<div class="kinds" id="kinds"></div>
+<div class="search"><input type="search" id="query" aria-label="搜索资料" placeholder="查名称、词缀效果或机制，例如 翠绿獠牙、Cyclone、暴击率">
+<button id="clear">重置</button></div>
+<div class="selects">
+<label>装备分类<select id="group"></select></label>
+<label>角色等级上限<input id="level" type="number" min="1" max="100" placeholder="不限"></label>
+<label>词缀来源<select id="pool"></select></label>
+<label>前后缀<select id="side"><option value="">全部</option><option value="Prefix">前缀</option><option value="Suffix">后缀</option></select></label>
+<label>底材物等<input id="ilvl" type="number" min="1" max="100" placeholder="不限"></label>
+</div>
+<div id="context"></div>
+</section>
+<div class="split" id="split" hidden>
+<section class="results" aria-label="搜索结果"><div id="count" aria-live="polite"></div><div id="rows"></div><button id="more" hidden>显示更多</button></section>
+<article id="detail" aria-label="资料详情"></article></div>
+<footer>资料摘自 PoE2DB 公开页面，包含部分未确认可掉落的物品。价格来自 poe.ninja。穿戴需求和物等分开核对，词缀列表不表示制作概率。</footer>
+</main></body></html>

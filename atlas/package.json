@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.43.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "scripts": {
+    "test": "node --test boss-model.test.mjs craft-guide.test.mjs craft-item.test.mjs weighted-craft.test.mjs",
+    "build": "esbuild src/main.tsx --bundle --jsx=automatic --minify --outfile=../public/atlas.js && esbuild src/today.mjs --bundle --format=esm --minify --outfile=../public/today.js && tailwindcss -i src/index.css -o ../public/atlas.css --minify"
+  }
+}
